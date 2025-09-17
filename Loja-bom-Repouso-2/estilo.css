@@ -1,0 +1,200 @@
+/* Estilos personalizados para o design geral */
+@import url('https://fonts.googleapis.com/css2?family=Inter:wght@400;600;700&display=swap');
+
+/* Configurações básicas */
+* {
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+}
+
+body {
+    font-family: 'Inter', sans-serif;
+    background-color: #f9fafb;
+    color: #1f2937;
+    display: flex;
+    flex-direction: column;
+    min-height: 100vh;
+}
+
+.container {
+    max-width: 1200px;
+    margin: 0 auto;
+    padding: 0 24px;
+}
+
+/* CABEÇALHO */
+.cabecalho {
+    background-color: #d1d5db;
+    padding: 16px;
+    box-shadow: 0 2px 4px rgba(0, 0, 0, 0.1);
+}
+
+.cabecalho .conteudo-cabecalho {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.cabecalho .logo-nome {
+    display: flex;
+    align-items: center;
+    gap: 16px;
+}
+
+.cabecalho .logo-nome .icone {
+    font-size: 48px;
+    color: #4b5563;
+}
+
+.cabecalho .logo-nome .titulo {
+    font-size: 30px;
+    font-weight: 600;
+    color: #374151;
+}
+
+.cabecalho .menu-navegacao {
+    display: none;
+}
+
+@media (min-width: 768px) {
+    .cabecalho .menu-navegacao {
+        display: flex;
+        align-items: center;
+        gap: 32px;
+    }
+}
+
+.cabecalho .menu-navegacao .link-menu {
+    font-size: 20px;
+    font-weight: 500;
+    color: #4b5563;
+    text-decoration: none;
+    transition-property: color;
+    transition-duration: 300ms;
+}
+
+.cabecalho .menu-navegacao .link-menu:hover {
+    color: #6b7280;
+}
+
+.cabecalho .icones-usuario {
+    display: flex;
+    align-items: center;
+    gap: 24px;
+    font-size: 24px;
+    color: #4b5563;
+}
+
+.cabecalho .icones-usuario .link-icone:hover {
+    color: #6b7280;
+}
+
+
+/* CONTEÚDO PRINCIPAL */
+.principal {
+    flex-grow: 1;
+}
+
+.secao-banner {
+    width: 100%;
+    position: relative;
+}
+
+.secao-banner .imagem-banner {
+    width: 100%;
+    height: auto;
+    object-fit: cover;
+    border-radius: 8px;
+    box-shadow: 0 4px 6px rgba(0, 0, 0, 0.1);
+}
+
+.secao-produtos {
+    padding: 48px 0;
+}
+
+.secao-produtos .titulo-secao {
+    font-size: 36px;
+    font-weight: 700;
+    text-align: center;
+    margin-bottom: 40px;
+}
+
+.secao-produtos .grid-produtos {
+    display: grid;
+    grid-template-columns: 1fr;
+    gap: 32px;
+}
+
+@media (min-width: 640px) {
+    .secao-produtos .grid-produtos {
+        grid-template-columns: repeat(2, 1fr);
+    }
+}
+
+@media (min-width: 1024px) {
+    .secao-produtos .grid-produtos {
+        grid-template-columns: repeat(3, 1fr);
+    }
+}
+
+.secao-produtos .card-produto {
+    background-color: #fff;
+    padding: 24px;
+    border-radius: 12px;
+    box-shadow: 0 4px 6px rgba(0, 0, 0, 0.1);
+    transition-property: all;
+    transition-duration: 300ms;
+    transform: translateY(0);
+}
+
+.secao-produtos .card-produto:hover {
+    box-shadow: 0 10px 15px rgba(0, 0, 0, 0.1);
+    transform: translateY(-4px);
+}
+
+.secao-produtos .card-produto .imagem-produto {
+    width: 100%;
+    border-radius: 6px;
+    margin-bottom: 16px;
+}
+
+.secao-produtos .card-produto .legenda-produto {
+    font-size: 20px;
+    font-weight: 600;
+    text-align: center;
+}
+
+/* RODAPÉ */
+.rodape {
+    background-color: #1f2937;
+    color: #fff;
+    padding: 24px 0;
+    margin-top: auto;
+}
+
+.rodape .conteudo-rodape {
+    text-align: center;
+}
+
+.rodape .logo-rodape {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+}
+
+.rodape .logo-rodape .icone {
+    font-size: 32px;
+    color: #d1d5db;
+}
+
+.rodape .logo-rodape .titulo {
+    font-size: 18px;
+    font-weight: 600;
+    margin-top: 8px;
+}
+
+.rodape .direitos-autorais {
+    margin-top: 16px;
+    color: #9ca3af;
+}
